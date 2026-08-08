@@ -106,11 +106,11 @@ const commands = [
           </div>
 
           <h1 className="text-5xl sm:text-7xl font-black text-cyan-300 [text-shadow:_0_0_25px_rgb(34_211_238_/_80%),_0_0_50px_rgb(14_116_144_/_60%)] tracking-tight mb-4">
-            Discord Bot
+            Kiri-Bot
           </h1>
 
           <p className="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-8">
-            An automated utility bot designed for server administration, CTF event coordination, and developer workflows.
+            Please add this bot, it has stuff which other bots dont have trust me :sob:
           </p>
 
           <a
