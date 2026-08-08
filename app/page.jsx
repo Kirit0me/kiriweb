@@ -98,11 +98,11 @@ export default function Home() {
 
   const navLinks = [
     { name: 'blogs', href: '/blog', icon: Terminal },
-    { name: 'novel', href: '/novel', icon: BookOpen },
+    // { name: 'novel', href: '/novel', icon: BookOpen },
     { name: 'media', href: '/media', icon: Film },
     { name: 'bot', href: '/bot', icon: Bot },
-    { name: 'games', href: '/games', icon: Gamepad2 },
-    { name: 'to-do', href: '/todo', icon: CheckSquare },
+    // { name: 'games', href: '/games', icon: Gamepad2 },
+    // { name: 'to-do', href: '/todo', icon: CheckSquare },
   ];
 
   const socials = [
@@ -118,7 +118,7 @@ export default function Home() {
   return (
     <main className="relative min-h-screen flex flex-col justify-between p-6 sm:p-10 text-slate-100 selection:bg-emerald-950 selection:text-emerald-300">
       {/* Dynamic Cyberpunk Shader Background */}
-      <CyberpunkMeshBG bgUrl="/tokyo.jpg" />
+      <CyberpunkMeshBG bgUrl="/tokyo.webp" />
 
       {/* Ambient Audio Player */}
       <audio ref={audioRef} loop src="/nobody.mp3" />

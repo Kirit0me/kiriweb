@@ -20,73 +20,73 @@ export default function MediaPage() {
     {
       category: 'Top 3 Anime',
       items: [
-        { title: 'K-on', image: '/media/anime1.png' },
-        { title: 'Psycho Pass', image: '/media/anime2.jpg' },
-        { title: 'One Outs', image: '/media/anime3.jpg' },
+        { title: 'K-on', image: '/media/anime1.webp' },
+        { title: 'Psycho Pass', image: '/media/anime2.webp' },
+        { title: 'One Outs', image: '/media/anime3.webp' },
       ],
     },
     {
       category: 'Top 3 Music Albums',
       items: [
-        { title: 'Meteora - Linkin Park', image: '/media/album1.jpg' },
-        { title: 'The Eminem Show - Eminem', image: '/media/album2.jpg' },
-        { title: 'Togeari - Togeari Togenashi', image: '/media/album3.jpg' },
+        { title: 'Meteora - Linkin Park', image: '/media/album1.webp' },
+        { title: 'The Eminem Show - Eminem', image: '/media/album2.webp' },
+        { title: 'Togeari - Togeari Togenashi', image: '/media/album3.webp' },
       ],
     },
     {
       category: 'Top 3 Movies',
       items: [
-        { title: 'Matrix', image: '/media/movie1.png' },
-        { title: 'Butterfly Effect', image: '/media/movie2.jpg' },
-        { title: 'Shawshank Redemption', image: '/media/movie3.jpg' },
+        { title: 'Matrix', image: '/media/movie1.webp' },
+        { title: 'Butterfly Effect', image: '/media/movie2.webp' },
+        { title: 'Shawshank Redemption', image: '/media/movie3.webp' },
       ],
     },
     {
       category: 'Top 3 Games',
       items: [
-        { title: 'Lies of P', image: '/media/game1.jpg' },
-        { title: 'Clair Obscur - Expedition 33', image: '/media/game2.jpg' },
-        { title: 'Sanabi', image: '/media/game3.jpg' },
+        { title: 'Lies of P', image: '/media/game1.webp' },
+        { title: 'Clair Obscur - Expedition 33', image: '/media/game2.webp' },
+        { title: 'Sanabi', image: '/media/game3.webp' },
       ],
     },
     {
       category: 'Top 3 Web Novels',
       items: [
-        { title: 'Mother of Learning', image: '/media/webnovel1.jpg' },
-        { title: 'Release that Witch', image: '/media/webnovel2.jpg' },
-        { title: 'My House of Horrors', image: '/media/webnovel3.jpg' },
+        { title: 'Mother of Learning', image: '/media/webnovel1.webp' },
+        { title: 'Release that Witch', image: '/media/webnovel2.webp' },
+        { title: 'My House of Horrors', image: '/media/webnovel3.webp' },
       ],
     },
     {
       category: 'Top 3 Books',
       items: [
-        { title: 'The Crippled God - Steven Erikson', image: '/media/book1.jpg' },
-        { title: 'Ubik - Philip K. Dick', image: '/media/book2.jpg' },
-        { title: 'Words of Radiance - Brandon Sanderson', image: '/media/book3.jpg' },
+        { title: 'The Crippled God - Steven Erikson', image: '/media/book1.webp' },
+        { title: 'Ubik - Philip K. Dick', image: '/media/book2.webp' },
+        { title: 'Words of Radiance - Brandon Sanderson', image: '/media/book3.webp' },
       ],
     },
     {
       category: 'Top 3 Manga',
       items: [
-        { title: 'Vagabond', image: '/media/manga1.png' },
-        { title: 'Kingdom', image: '/media/manga2.png' },
-        { title: 'Oyasumi Punpun', image: '/media/manga3.jpg' },
+        { title: 'Vagabond', image: '/media/manga1.webp' },
+        { title: 'Kingdom', image: '/media/manga2.webp' },
+        { title: 'Oyasumi Punpun', image: '/media/manga3.webp' },
       ],
     },
     {
       category: 'Top 3 Webtoons',
       items: [
-        { title: 'Hand Jumper', image: '/media/webtoon1.jpg' },
-        { title: 'Bastard', image: '/media/webtoon2.jpg' },
-        { title: 'Purple Hyacinth', image: '/media/webtoon3.jpg' },
+        { title: 'Hand Jumper', image: '/media/webtoon1.webp' },
+        { title: 'Bastard', image: '/media/webtoon2.webp' },
+        { title: 'Purple Hyacinth', image: '/media/webtoon3.webp' },
       ],
     },
     {
       category: 'Top 3 Manhwa/Manhua',
       items: [
-        { title: 'Omniscient Readers Viewpoint', image: '/media/manhwa1.jpg' },
-        { title: 'Versatile Mage', image: '/media/manhwa2.jpeg' },
-        { title: 'Tower of God', image: '/media/manhwa3.jpg' },
+        { title: 'Omniscient Readers Viewpoint', image: '/media/manhwa1.webp' },
+        { title: 'Versatile Mage', image: '/media/manhwa2.webp' },
+        { title: 'Tower of God', image: '/media/manhwa3.webp' },
       ],
     },
   ];
@@ -96,7 +96,7 @@ return (
       {/* Background Image Backdrop */}
       <div 
         className="fixed inset-0 -z-20 bg-cover bg-center bg-no-repeat opacity-40 mix-blend-luminosity"
-        style={{ backgroundImage: `url('/media-bg.jpg')` }} 
+        style={{ backgroundImage: `url('/media-bg.webp')` }} 
       />
 
       {/* Dark Ambient Amber Overlay */}
